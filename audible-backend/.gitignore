@@ -34,3 +34,11 @@ build/
 
 # Ignore all markdown documentation files in this folder
 *.md
+
+# Ignore local application log files and directories
+logs/
+*.log
+
+# Ignore test output dump files
+test_output*.txt
+*.txt
