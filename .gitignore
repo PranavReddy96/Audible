@@ -1,0 +1,9 @@
+# Ignore everything in the workspace root by default
+/*
+
+# Do not ignore the .gitignore file itself
+!/.gitignore
+
+# Do not ignore the audible-backend and audible-frontend directories
+!/audible-backend/
+!/audible-frontend/
